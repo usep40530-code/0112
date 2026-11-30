@@ -1,0 +1,16 @@
+ADD YOUR LETTER PHOTOS HERE
+============================
+
+Put your own photos in this folder using these exact filenames:
+
+letter-miss-me.jpg          -> "When you miss me"	
+letter-feel-low.jpg         -> "When you feel low"
+letter-reassurance.jpg      -> "When you need reassurance"
+letter-difficult-day.jpg    -> "After a difficult day"
+letter-ordinary-day.jpg     -> "On an ordinary day"
+
+Copy photos into this images folder using VS Code or File Explorer.
+The website has NO photo upload buttons. Photos are optional; if a file
+is missing, the letter still opens and shows an empty photo space.
+For easiest setup, use JPG files. If using PNG, change the filename
+extension in that letter's data-image value in index.html.
