@@ -62,7 +62,7 @@ document.querySelectorAll(".mini-letter").forEach(card => {
     empty.hidden = false;
     preview.onload = () => { preview.hidden = false; empty.hidden = true; };
     preview.onerror = () => { preview.hidden = true; empty.hidden = false; };
-    preview.src = "images/" + card.dataset.image;
+   preview.src = card.dataset.image;
     dialog.showModal();
     makeHearts(8);
   });
